@@ -33,14 +33,17 @@ public class test {
 
     public static void testing(int n){
 
-        for(int i = 0; i < n; i++){
+        for(int i = 1; i < n; i++){
             //System.out.print(i + "i, ");
             for(int j = i; j < n; j++){
-                System.out.print(j + " ");
-                for(int k = i; k < n; k++){
-                    System.out.print(k + " ");
-                }
-                System.out.println();
+                System.out.print("   ");
+//                for(int k = n; k > 0; k--){
+//                    System.out.print(" * ");
+//                }
+               // System.out.println();
+            }
+            for(int k = n - i; k < n; k++){
+                System.out.print(" * ");
             }
             System.out.println();
         }
