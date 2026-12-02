@@ -35,13 +35,16 @@ public class test {
 
         for(int i = 1; i < n; i++){
             //System.out.print(i + "i, ");
-           // for(int j = i; j < n; j++){
-                //System.out.print(" * ");
-//                for(int k = n; k > 0; k--){
-//                    System.out.print(" * ");
-//                }
-               // System.out.println();
-            //}
+            for(int j = i; j < n; j++){
+                System.out.print(" * ");
+                for(int k = n; k > 0; k--){
+                    System.out.print(" * ");
+                }
+                System.out.println();
+            }
+
+
+
             for(int k = n - i; k < n; k++){
                 System.out.print("   ");
             }

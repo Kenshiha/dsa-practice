@@ -8,7 +8,6 @@ public class SudokuSolver {
     private static final int GRID_SIZE = 9;
     // checks if number is in whole row
     private static boolean isNumInRow(int[][] sudoku, int number, int row){
-
         for(int i = 0; i < GRID_SIZE; i++){
             if(sudoku[row][i] == number){
                 return true;
@@ -18,7 +17,6 @@ public class SudokuSolver {
     }
     // checks if number is in whole column
     private static boolean isNumInColumn(int[][] sudoku, int number, int column){
-
         for(int i = 0; i < GRID_SIZE; i++){
             if(sudoku[i][column] == number){
                 return true;
@@ -109,7 +107,7 @@ public class SudokuSolver {
                 {0,0,0,0,0,0,0,0,0},
                 {0,0,0,0,0,0,0,0,0},
                 {0,0,0,0,0,0,0,0,0},
-                {0,0,0,0,5,0,0,0,0},
+                {0,0,0,0,0,0,0,0,0},
                 {0,0,0,0,0,0,0,0,0},
                 {0,0,0,0,0,0,0,0,0},
                 {0,0,0,0,0,0,0,0,0},
