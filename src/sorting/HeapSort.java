@@ -1,4 +1,9 @@
 package sorting;
+//  Heap
+//  for left child      2 * i + 1
+//  for right child     2 * i + 2
+//  for parent          (i - 1) / 2
+//  Last Leaf Node      (n / 2) - 1
 
 public class HeapSort {
     int[] heap;
@@ -22,7 +27,6 @@ public class HeapSort {
        if(size <= 0){
            return;
        }
-
        int n = size;
 
        for(int i = (n/2) - 1; i >= 0; i--){
