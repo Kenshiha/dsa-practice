@@ -77,7 +77,6 @@ public class SudokuSolver {
                 }
             }
         }
-
         if(bestRow == -1){
             return true;
         }
@@ -86,7 +85,6 @@ public class SudokuSolver {
         }
         return false;
     }
-
     private static boolean findCandidet(int[][] sudoku, int bestRow, int bestColumn, List<Integer> bestCandidate){
         for(int num : bestCandidate){
             sudoku[bestRow][bestColumn] = num;
