@@ -19,21 +19,14 @@ public class QuickSort {
         for(int j = start; j < end; j++){
             if(arr[j] <= piviot){
                 i++;
-                int temp = arr[j];
-                arr[j] = arr[i];
-                arr[i] = temp;
-              //  swap(arr,i,j);
+                swap(arr,i,j);
             }
         }
-        int temp = arr[i+1];
-        arr[i+1] = arr[end];
-        arr[end] = temp;
-      //  swap(arr, i+1,end);
+        swap(arr, i+1,end);
         return i+1;
     }
 
     public static void swap(int[] arr, int i, int j){
-
         int temp = arr[i];
         arr[i] = arr[j];
         arr[j] = temp;

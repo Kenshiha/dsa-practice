@@ -35,7 +35,7 @@ public class MergeSort {
             temp[k++] = arr[right++];
         }
 
-        for(int i =0; i < temp.length;i++){
+        for(int i = 0; i < temp.length; i++){
             arr[low + i] = temp[i];
         }
     }

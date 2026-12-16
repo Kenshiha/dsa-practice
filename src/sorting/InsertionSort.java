@@ -22,7 +22,7 @@ public class InsertionSort {
     }
 
     public static void main(String[] args){
-        int arr[] = {2,1,4,8,5,7,6,9};
+        int arr[] = {1,2,5,4,5,7,6,9};
         System.out.println("Before Sorting = "+ Arrays.toString(arr));
 
         insertionSort(arr);
