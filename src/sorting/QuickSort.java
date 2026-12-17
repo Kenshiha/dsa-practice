@@ -5,25 +5,25 @@ import java.util.Arrays;
 public class QuickSort {
 
     public static void quickSort(int[] arr,int start, int end){
-      if(start < end ){
-        int finalPiviot = partition(arr, start, end);
+      if (start < end){
+          int finalPivot = partition(arr, start, end);
 
-        quickSort(arr,start,finalPiviot-1);
-        quickSort(arr,finalPiviot+1,end);
+          quickSort(arr, start, finalPivot - 1);
+          quickSort(arr, finalPivot + 1, end);
       }
     }
     public static int partition(int[] arr,int start, int end){
-        int piviot = arr[end];
-        int i = start - 1;
+       int pvt = arr[end];
+       int i = start - 1;
 
-        for(int j = start; j < end; j++){
-            if(arr[j] <= piviot){
-                i++;
-                swap(arr,i,j);
-            }
-        }
-        swap(arr, i+1,end);
-        return i+1;
+       for(int j = start; j < end; j++){
+           if(arr[j] <= pvt){
+               i++;
+               swap(arr, i,j);
+           }
+       }
+       swap(arr, i+1, end);
+       return i + 1;
     }
 
     public static void swap(int[] arr, int i, int j){
