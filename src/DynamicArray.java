@@ -9,11 +9,8 @@ public class DynamicArray {
         arr = new int[capacity];
     }
 
-
     //Insert at the end of an array
     public void add(int val){
-
-
         if(size == capacity){
             grow();
         }
@@ -167,7 +164,9 @@ public class DynamicArray {
         nums.display();
         nums.remove();
         nums.display();
-
+        nums.add(30);
+        nums.add(40);
+        nums.add(50);
         int x = nums.get(1);
 
         System.out.println(x);
