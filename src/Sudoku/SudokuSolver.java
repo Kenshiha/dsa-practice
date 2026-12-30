@@ -4,7 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class SudokuSolver {
-
     private static final int GRID_SIZE = 9;
     // checks if number is in whole row
     private static boolean isNumInRow(int[][] sudoku, int number, int row){
@@ -88,7 +87,6 @@ public class SudokuSolver {
     private static boolean findCandidet(int[][] sudoku, int bestRow, int bestColumn, List<Integer> bestCandidate){
         for(int num : bestCandidate){
             sudoku[bestRow][bestColumn] = num;
-
             if(solveSudoku(sudoku)){
                 return true;
             }
